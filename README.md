@@ -1,74 +1,60 @@
-# Isaac Said Martinez Ceron  
-**Mexico City, Mexico 🇲🇽**
+<p align="center">
+  <img src="assets/profile-banner.jpg" width="100%" alt="SulkBash beside a wireframe plot of z = sin(x) cos(y)">
+</p>
 
-**Machine Learning Engineer | Data Analyst | Software Developer**  
-*Transforming data into insights, code into solutions.*  
+<h1 align="center">Isaac Said Martínez Cerón</h1>
 
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://linkedin.com/in/isaac-said-martínez-cerón-945322203/)
-[![Portfolio](https://img.shields.io/badge/💼Portfolio-Visit-orange?style=flat)](https://your-portfolio-site.com)
-[![Email](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:elobowth@gmail.com)
+<p align="center">
+  <strong>Machine learning engineer · Data analyst · Software developer</strong><br>
+  Based in Mexico City, I build desktop tools, analyze data, and turn math into interactive visuals.
+</p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/isaac-said-mart%C3%ADnez-cer%C3%B3n-945322203/">LinkedIn</a>
+  &nbsp;·&nbsp; <a href="mailto:elobowth@gmail.com">Email</a>
+  &nbsp;·&nbsp; <a href="https://github.com/SulkBash?tab=repositories">All repositories</a>
+</p>
 
-## 🚀 Featured Projects
+## Selected work
 
-| Project | Description | Tools | Outcome |
-|---------|-------------|-------|---------|
-| **[Download Sorter App](https://github.com/SulkBash/Download-Sorter-App)** | A smart, customizable file management tool that automatically organizes your downloads folder. | Python, Json | 10+ Customers Satisfied |
-| **[Hanging Chain Simulation](https://github.com/SulkBash/Chain-Simulation)** | A real-time interactive physics simulation of a falling chain with Verlet integration. | Python | Helps in Research |
-| **[2D Collition Simulation](https://github.com/SulkBash/Collision-Simulator)** | A 2D physics simulator that models elastic and inelastic collisions between multiple particles with real-time visualization. | Python | Game Development, Helps in Research |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/SulkBash/MathCourier">MathCourier</a></strong><br>
+      A WhatsApp bot that renders equations, solves symbolic math, and animates 2D and 3D plots.<br><br>
+      <a href="https://github.com/SulkBash/MathCourier#see-mathcourier-in-action">See the plots ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/SulkBash/ScreenToSearch">Screen to Search</a></strong><br>
+      Copy, search, or translate text from anywhere on your screen with OCR. Available for Windows, macOS, and Linux.<br><br>
+      <a href="https://github.com/SulkBash/ScreenToSearch/releases">Get the app ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/SulkBash/CEPxico">CEPxico</a></strong><br>
+      A desktop app and CLI that read SPEI receipts and verify the transfers against Banxico.<br><br>
+      <a href="https://github.com/SulkBash/CEPxico/releases/latest">Get CEPxico ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/SulkBash/hackathon-unam">La Guerra de los 3.5 Segundos</a></strong><br>
+      A Spanish-language dashboard that uses NFL tracking data to explore how pass rush changes with time to throw.<br><br>
+      <a href="https://github.com/SulkBash/hackathon-unam#hallazgo-principal">Read the findings ↗</a>
+    </td>
+  </tr>
+</table>
 
----
+## More projects
 
-## 🛠️ Technical Skills
+- **[Falling Chain Simulation](https://github.com/SulkBash/Chain-Simulation)** lets you drag a chain in real time and see how it responds to changes in gravity. It uses Verlet integration.
+- **[2D Collision Simulator](https://github.com/SulkBash/Collision-Simulator)** visualizes elastic and inelastic particle collisions in Pygame.
+- **[Download Sorter](https://github.com/SulkBash/Download-Sorter-App)** organizes your downloads with customizable rules.
 
-**Programming Languages**
+<details>
+  <summary><strong>Tools and workflow</strong></summary>
 
-[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
-[![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)](#)
-[![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)](#)
-[![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)](#)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
+- **Languages** · Python, JavaScript, Java, C, C++
+- **Machine learning and data** · PyTorch, TensorFlow, pandas, NumPy, Matplotlib, MySQL, MLflow, Optuna
+- **Testing and deployment** · Git, pytest, pre-commit, CI/CD, Docker, AWS ECS, Terraform
 
-
-**Machine Learning**  
-
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)](https://img.shields.io/badge/TensorFlow-FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-
-**Data Analysis**  
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)](#)
-[![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)](#)
-[![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)](#)
-[![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?logo=matplotlib&logoColor=fff)](#)
-
-**Software Engineering**  
-[![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?logo=amazon-web-services&logoColor=white)](#)
-[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
-
----
-
-## 📊 GitHub Stats
-
-![SulkBash's Stats](https://github-readme-stats.vercel.app/api?username=SulkBash&show_icons=true&theme=tokyonight&hide=issues)
-![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=SulkBash&theme=tokyonight)
-
----
-
-## 🔧 How I Work
-
-- **ML Workflow**: Experiment tracking with MLflow, hyperparameter tuning with Optuna.  
-- **Code Quality**: Enforced with `pytest`, `pre-commit`, and CI/CD pipelines.  
-- **Deployment**: Dockerized apps on AWS ECS, managed with Terraform.  
-- **Collaboration**: Agile (Scrum) workflows via Jira and GitHub Projects.
-
----
-
-## 🤝 Let's Connect!
-
-- 🔗 [LinkedIn](https://linkedin.com/in/isaac-said-martínez-cerón-945322203/)  
-- 📧 [Email](mailto:elobowthl@gmail.com)  
-- 🌐 [Portfolio](https://your-portfolio-site.com)  
-- 💼 [Resume](https://drive.google.com/your-resume-link)
-
----
+</details>
