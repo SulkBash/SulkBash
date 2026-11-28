@@ -1,7 +1,7 @@
 <h1 align="center">Isaac Said Martínez Cerón</h1>
 
 <p align="center">
-  <strong>Machine learning engineer · Data analyst · Software developer</strong><br>
+  <strong>Physicist · Data analyst · Software developer</strong><br>
   Based in Mexico City, I build desktop tools, analyze data, and turn math into interactive visuals.
 </p>
 
