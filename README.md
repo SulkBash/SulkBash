@@ -11,29 +11,6 @@
   &nbsp;·&nbsp; <a href="https://github.com/SulkBash?tab=repositories">All repositories</a>
 </p>
 
-## One frame before impact
-
-Two particles of equal mass are about to collide head-on. If the collision is perfectly elastic, what are their speeds afterward?
-
-```text
-    A              B
-    ● ───→         ●
-    3 m/s          0 m/s
-```
-
-<details>
-<summary><strong>Reveal the next frame</strong></summary>
-
-```text
-    A              B
-    ●              ● ───→
-    0 m/s          3 m/s
-```
-
-The particles swap velocities. A stops, and B carries on at 3 m/s. Try changing the masses or switching to an inelastic collision in my [2D Collision Simulator](https://github.com/SulkBash/Collision-Simulator).
-
-</details>
-
 ## Selected work
 
 <table>
